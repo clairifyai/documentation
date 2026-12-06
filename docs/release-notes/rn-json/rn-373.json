@@ -1,0 +1,76 @@
+{
+    "version": "3.7.3",
+    "title": "Action Items, Per-App Permissions & Easier Instance Management",
+    "type": "release",
+    "date": "2026-12-08",
+    "description": "Lets Claire suggest one-tap actions from your email, lets you turn on apps such as your calendar one at a time, gives administrators member profiles, tracked rollouts, one-step reinstalls and a security view, and adds summary details, deleted-email recovery, and several fixes.",
+    "items": {
+        "features": [
+            {
+                "name": "Action Items From Your Email",
+                "details": "Claire now reads new email in the background and suggests actions you can take, such as scheduling a meeting, as chips on the email's card in the Instack. Tap a chip to open a chat about that email and start the action; actions that change something still ask for your approval. Chips disappear once the action is done, can be dismissed, and show a link to connect or install anything that's missing. Action items are found by a model on your Claire instance, never a cloud model, and you can turn them off under Background features in your assistant settings."
+            },
+            {
+                "name": "Built-in Background Jobs for Admins",
+                "details": "Administrators can manage Claire's background features for each instance under Claire Management > Cron Jobs > Assigned > Built-in Cron Jobs: turn each job on or off, change how often it runs and adjust its settings, run it straight away, review a readable run history, and see how many users have turned it off. Each change shows Pending, then Applied, or Failed with the reason, and only superadmins and the instance's organization admins can make changes."
+            },
+            {
+                "name": "Turn On Apps One at a Time",
+                "details": "Signing in with Google or Microsoft no longer asks for access to your calendar. Instead, turn on apps such as Outlook Calendar and Google Calendar for each connected account from Settings > Integrations, and only that app's permissions are requested. When an app is off, Claire doesn't use that account for it; turning it back on needs no new approval. The app shows when some permissions are missing or when an IT administrator must approve, with a link to send them. If you already use your calendar with Claire, it stays on, and administrators can see which apps each user has turned on."
+            },
+            {
+                "name": "Member Profiles and Tracked Rollouts",
+                "details": "Administrators can save a member's tools, skills, and scheduled jobs as a profile, apply it to one or many members, and mark a default profile so new members are set up automatically. The Rollouts tab shows each rollout's progress on every instance, queues offline instances until they're back, and lets you retry any instance that failed. Organization admins see a banner when something new has been rolled out to their instances."
+            },
+            {
+                "name": "Reinstall Tools and Skills",
+                "details": "If a Claire instance loses its tools or skills, for example after a reset, superadmins can reinstall all of its tools from the Tools tab, and superadmins and organization admins can reinstall skills for one, selected, or all members from Members > Assigned. Only what should be on the instance is sent back, and each reinstall shows how many items were sent, skipped, and failed."
+            },
+            {
+                "name": "Security Tile on the Claire Dashboard",
+                "details": "The Claire dashboard has a new Security tile that shows how many of an instance's safeguards are on and what they caught in the last 30 days. Details shows each safeguard's status and, if it isn't working, why."
+            }
+        ],
+        "enhancements": [
+            {
+                "name": "See How a Summary Was Made",
+                "details": "In the mobile app, press and hold an email card to open AI Processing Details without opening the email. See its category, the summarization prompt used, the security scan result, whether personal information was found and masked, and the item type. More details shows the risk score, the kinds of personal information found and how many of each, and why a check failed when it did. The personal details themselves are never shown."
+            },
+            {
+                "name": "Recover Deleted Emails",
+                "details": "If you delete an email by mistake, open the Deleted filter in the Mailroom and swipe right on it. It's marked as read and moves back to the Read filter."
+            },
+            {
+                "name": "Safer Email Processing",
+                "details": "Clairify now checks that Gmail notifications genuinely come from Google, and removes hidden characters from emails before Claire reads them. Emoji and text in languages that rely on special joining characters display unchanged."
+            }
+        ],
+        "fixes": [
+            {
+                "name": "Left swipe on deleted emails",
+                "details": "Swiping left on an email in the Deleted filter no longer shows an error. The card shows Skip and moves to the back of the deck."
+            },
+            {
+                "name": "Connector missing its API key",
+                "details": "Claire now tells you when a connector is missing its API key and explains how to add one, instead of failing silently."
+            },
+            {
+                "name": "Embedded photos in Gmail emails",
+                "details": "A photo embedded in a Gmail email is now counted as an attachment when the email also has a file attached."
+            },
+            {
+                "name": "Channels screen delay",
+                "details": "The Channels screen in the mobile app now opens without a delay."
+            },
+            {
+                "name": "Talk to a Founder link",
+                "details": "The Talk to a Founder button on the home page now opens the founder's LinkedIn profile."
+            }
+        ],
+        "links": [
+            {
+                "Release Note": "https://docs.clairify.ai/release-notes/rn-373/"
+            }
+        ]
+    }
+}
